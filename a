@@ -1,0 +1,29 @@
+[33mcommit 225f66483ef409dbaeae2ff687edb84aeb79d180[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature-amimmd[m[33m)[m
+Author: amirmmd <amirbak2424@gmail.com>
+Date:   Tue Oct 21 16:21:43 2025 +0330
+
+     make new student folder and a text file
+
+[33mcommit d94afab97329f4b623a6f9952145965b062e81ac[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m
+Author: Younes Kazemi M. <ykazemim04@gmail.com>
+Date:   Sat Sep 27 02:42:36 2025 +0330
+
+    Update README
+
+[33mcommit 41f5cfcf3989a649c876fad9b8934bb96ea15c6c[m
+Author: Younes Kazemi M. <ykazemim04@gmail.com>
+Date:   Sat Sep 27 02:30:32 2025 +0330
+
+    chore: add README and .gitkeep
+
+[33mcommit 9223b478c4fdadebe775a921485e736a9c4c9326[m
+Author: Younes Kazemi M. <ykazemim04@gmail.com>
+Date:   Sat Sep 27 02:04:30 2025 +0330
+
+    init: add .gitignore
+
+[33mcommit 796d8404961c672c94118d2049bdb2e5f155de05[m
+Author: Younes Kazemi M. <ykazemim04@gmail.com>
+Date:   Sat Sep 27 01:59:49 2025 +0330
+
+    Initial commit
